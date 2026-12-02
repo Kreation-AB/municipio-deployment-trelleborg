@@ -24,8 +24,8 @@ jobs:
         deploy-host-user-key: ${{ secrets.DEPLOY_KEY_PROD }}
         deploy-host-web-server-user: ${{ secrets.WEB_SERVER_USER_PROD }}
         php-version: ${{ secrets.PHP_VERSION }}
-        kill-lsphp: false,
-        skip-preflight: true,
+        kill-lsphp: false
+        skip-preflight: true
         github-token: ${{ secrets.GITHUB_TOKEN }}
         acf-key: ${{ secrets.ACF_PRO_KEY }}
         newrelic-app-id: ${{ secrets.NEWRELIC_APP_ID }}
